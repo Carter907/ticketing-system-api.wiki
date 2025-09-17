@@ -1,0 +1,1 @@
+The point of this project is to replicate the ticket tracking system that would be taking place in the average IT Help Desk. Tickets are created whenever clients have technical problems. This helps keep track of ongoing service and document solutions.
