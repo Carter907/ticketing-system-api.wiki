@@ -19,3 +19,7 @@ const privateAPIKey = 'pk_TryHackMe-1337';
 ### Minify and Obfuscate Your JavaScript Code
 
 Minifying and obfuscating JS code reduces its size, improves load time, and makes it harder for attackers to understand the logic of the code. Therefore, always minify and obfuscate the code when using code in production. The attacker can eventually reverse engineer it, but getting the original code will take at least some effort. 
+
+
+#### References
+- TryHackMe (https://tryhackme.com/room/javascriptessentials?taskNo=8&sharerId=6827c597992d75bfdc398102)
