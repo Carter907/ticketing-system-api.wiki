@@ -3,7 +3,7 @@ Create Ticket
 Endpoint: POST /tickets/create
 
 Request Body:
-```
+```json
 {
   "id": 1,
   "subject": "Unable to access email",
@@ -12,7 +12,7 @@ Request Body:
 }
 ```
 Response:
-```
+```json
 {
   "id": 1,
   "subject": "Unable to access email",
